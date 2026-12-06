@@ -11,3 +11,6 @@ This index tracks every change request that lands on this repository.
 
 Series tag `CR-DI-CAT-NN`, sequential. Cross-repo CRs that touch this
 repository are recorded here with their home-repo identifier.
+| [CR-DI-CAT-02](CR-DI-CAT-02-entity-dossier.md) | Entity Dossier Scaffold (Digital Identity) | **Landed (this PR)** | Additive dossier: metamodel definition, consumption contract, material resources, grounding standard. No records or layout changes. |
+| [CR-DI-CAT-02](CR-DI-CAT-02-entity-dossier.md) | Entity Dossier Scaffold (Digital Identity) | **Landed (this PR)** | Additive dossier: metamodel definition, consumption contract, material resources, grounding standard. No records or layout changes. |
+
